@@ -1,0 +1,10 @@
+.venv/
+venv/
+newvenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.env
+.env.*
+!.env.example
